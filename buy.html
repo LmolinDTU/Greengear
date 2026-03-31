@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Køb - Green Gear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="loadProductsPage()">
+
+  <header class="top-bar">
+    <div class="logo">
+      <a href="index.html">Green Gear</a>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Søg efter gear..." oninput="loadProductsPage()">
+    </div>
+
+    <div class="top-icons">
+      <a href="login.html">👤</a>
+      <a href="favorites.html">❤</a>
+      <a href="sell.html">＋</a>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <a href="buy.html?category=Jakker">Jakker</a>
+<a href="buy.html?category=Bukser">Bukser</a>
+<a href="buy.html?category=Madlavning">Madlavning</a>
+<a href="buy.html?category=Værktøj">Værktøj</a>
+<a href="buy.html?category=Rygsække">Rygsække</a>
+  </nav>
+
+  <main class="container">
+    <section class="page-title">
+      <h1>Køb brugt outdoor gear</h1>
+      <p>Tryk på en annonce for at se mere.</p>
+    </section>
+
+    <section id="productsContainer" class="product-grid large-gap"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="about.html">Om os</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="#">Vilkår</a>
+    </div>
+    <p>Green Gear - Outdoor gear til nye eventyr</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

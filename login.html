@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Green Gear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="showLoginStatus()">
+
+  <header class="top-bar">
+    <div class="logo">
+      <a href="index.html">Green Gear</a>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Søg efter gear...">
+    </div>
+
+    <div class="top-icons">
+      <a href="login.html">👤</a>
+      <a href="favorites.html">❤</a>
+      <a href="sell.html">＋</a>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <a href="buy.html">Køb</a>
+    <a href="sell.html">Sælg</a>
+    <a href="favorites.html">Favoritter</a>
+  </nav>
+
+  <main class="container">
+    <section class="form-wrapper">
+      <div class="form-box">
+        <h1>Login</h1>
+
+        <form onsubmit="loginUser(event)">
+          <label for="loginUsername">Brugernavn</label>
+          <input type="text" id="loginUsername" placeholder="Skriv dit brugernavn">
+
+          <label for="loginPassword">Kodeord</label>
+          <input type="password" id="loginPassword" placeholder="Skriv dit kodeord">
+
+          <button type="submit" class="login-btn">Log ind</button>
+        </form>
+
+        <p id="loginMessage"></p>
+        <p id="currentUserMessage"></p>
+        <button onclick="logoutUser()" class="secondary-btn">Log ud</button>
+        <p>Har du ikke en konto? <a href="register.html">Opret konto her</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="about.html">Om os</a>
+      <a href="contact.html">Kontakt</a>
+    </div>
+    <p>Green Gear - Outdoor gear til nye eventyr</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

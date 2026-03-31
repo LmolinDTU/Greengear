@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favoritter - Green Gear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="loadFavoritesPage()">
+
+  <header class="top-bar">
+    <div class="logo">
+      <a href="index.html">Green Gear</a>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Søg efter gear...">
+    </div>
+
+    <div class="top-icons">
+      <a href="login.html">👤</a>
+      <a href="favorites.html">❤</a>
+      <a href="sell.html">＋</a>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <a href="buy.html">Køb</a>
+    <a href="sell.html">Sælg</a>
+    <a href="favorites.html">Favoritter</a>
+  </nav>
+
+  <main class="container">
+    <section class="page-title">
+      <h1>Mine favoritter</h1>
+      <p>Dine gemte annoncer</p>
+    </section>
+
+    <section id="favoritesContainer" class="product-grid large-gap"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="about.html">Om os</a>
+      <a href="contact.html">Kontakt</a>
+    </div>
+    <p>Green Gear - Outdoor gear til nye eventyr</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

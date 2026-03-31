@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sælg - Green Gear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="checkSellAccess()">
+
+  <header class="top-bar">
+    <div class="logo">
+      <a href="index.html">Green Gear</a>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Søg efter gear...">
+    </div>
+
+    <div class="top-icons">
+      <a href="login.html">👤</a>
+      <a href="favorites.html">❤</a>
+      <a href="sell.html">＋</a>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <a href="buy.html">Køb</a>
+    <a href="sell.html">Sælg</a>
+    <a href="favorites.html">Favoritter</a>
+  </nav>
+
+  <main class="container">
+    <section class="form-wrapper">
+      <div class="form-box">
+        <h1>Opret annonce</h1>
+
+        <form onsubmit="createProduct(event)">
+          <label for="productName">Produktnavn</label>
+          <input type="text" id="productName" placeholder="Fx Fjällräven Bukser">
+
+          <label for="productPrice">Pris</label>
+          <input type="text" id="productPrice" placeholder="Fx 400">
+
+          <label for="productLocation">By</label>
+          <input type="text" id="productLocation" placeholder="Fx Aarhus">
+
+          <label for="productCategory">Kategori</label>
+          <input type="text" id="productCategory" placeholder="Fx Bukser">
+
+          <label for="productImage">Billednavn</label>
+          <input type="text" id="productImage" placeholder="Fx pants.jpg">
+
+          <label for="productDescription">Beskrivelse</label>
+          <textarea id="productDescription" rows="5" placeholder="Skriv noget om produktet"></textarea>
+
+          <button type="submit" class="login-btn">Opret annonce</button>
+        </form>
+
+        <p id="sellMessage"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="about.html">Om os</a>
+      <a href="contact.html">Kontakt</a>
+    </div>
+    <p>Green Gear - Outdoor gear til nye eventyr</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
